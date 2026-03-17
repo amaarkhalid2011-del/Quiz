@@ -1,0 +1,19 @@
+print("-----QUIZ-----")
+
+a = int(input("6 * 9 = "))
+b = int(input("4 / 4 = "))
+c = int(input("9 + 4 = "))
+d = int(input("2 - 8 = "))
+e = int(input("4 - 5 = "))
+marks = 0
+if a == 54:
+    marks += 1
+if b == 1:
+    marks += 1
+if c == 13:
+    marks += 1
+if d == -6:
+    marks += 1
+if e == -1:
+    marks += 1
+print(f"You got {marks}/5")
